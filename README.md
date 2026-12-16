@@ -37,7 +37,7 @@
 <table>
   <tr>
     <td width="58%" valign="top">
-      <h3><code>01 // ABOUT_ME</h3>
+      <h3><code>01 // ABOUT_ME.json</h3>
       <p>
         Hi, I'm <b>Dewi Aidah</b> — an Information Systems student at <b>Universitas Budi Luhur</b> and an <b>ICT Laboratory Assistant</b>. I bridge structured system logic with creative visual design to build practical web applications and user-centered interfaces.
       </p>
