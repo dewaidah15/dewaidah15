@@ -2,7 +2,7 @@
 <!-- 1. CUSTOM SVG HEADER BANNER (ISOMETRIC & CYBER-EDITORIAL VIBE)        -->
 <!-- ===================================================================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6d28d9&height=230&section=header&text=DEWI%20AIDAH&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=%3Cdeveloper%20mode%3D%22creative%22%3E%20%E2%80%A2%20Information%20Systems%20%40%20Budi%20Luhur%20University&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Dewi Aidah Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6d28d9&height=230&section=header&text=DEWI%20AIDAH&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=CREATIVE%20DEVELOPER%20%E2%80%A2%20Information%20Systems%20%40%20Budi%20Luhur%20University&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Dewi Aidah Header" />
 </div>
 
 <!-- ===================================================================== -->
