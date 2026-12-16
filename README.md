@@ -2,7 +2,7 @@
 <!-- 1. CUSTOM SVG HEADER BANNER (ISOMETRIC & CYBER-EDITORIAL VIBE)        -->
 <!-- ===================================================================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6d28d9&height=230&section=header&text=DEWI%20AIDAH&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=CREATIVE%20DEVELOPER%20%E2%80%A2%20Information%20Systems%20%40%20Budi%20Luhur%20University&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Dewi Aidah Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:312e81,100:6d28d9&height=230&section=header&text=DEWI%20AIDAH&fontSize=52&fontColor=f8fafc&fontAlignY=38&desc=Information%20Systems%20%40%20Budi%20Luhur%20University&descAlignY=58&descSize=16&animation=twinkling" width="100%" alt="Dewi Aidah Header" />
 </div>
 
 <!-- ===================================================================== -->
@@ -18,7 +18,7 @@
       <img src="https://img.shields.io/badge/PORTFOLIO-dewi--curriculumvitae.pages.dev-6D28D9?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" />
     </a>
     <a href="https://www.linkedin.com/in/dewi-aidah-886807369" target="_blank">
-      <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+      <img src="https://img.shields.io/badge/LINKEDIN-Dewi Aidah-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
     </a>
     <a href="mailto:dewiaidah48@gmail.com">
       <img src="https://img.shields.io/badge/EMAIL-dewiaidah48%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -174,7 +174,6 @@
         <li><b>2026:</b> Presenter — <i>Gamifying Environmental Education Project</i></li>
         <li><b>2026:</b> Book Co-Author — <i>Youth #ForIndonesia Vol. 2</i></li>
         <li><b>2025:</b> Bebras Indonesia National Workshop &amp; Algorithm IT Workshop</li>
-        <li><b>2023 – 2025:</b> Vice Chair — <i>Teater Seni SMAN 1 Karawang (Tesnika)</i></li>
       </ul>
     </td>
     <td width="50%" align="center" valign="middle">
