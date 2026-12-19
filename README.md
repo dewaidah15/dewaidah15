@@ -43,7 +43,7 @@
       </p>
       <ul>
         <li>🔭 <b>Currently Building:</b> Full-stack web platforms &amp; interactive UI/UX prototypes</li>
-        <li>🧪 <b>Lab Role:</b> Managing ICT lab infrastructure &amp; mentoring practical sessions</li>
+        <li>🖥️ <b>Lab Role:</b> Managing ICT lab infrastructure &amp; mentoring practical sessions</li>
         <li>✍️ <b>Published Co-Author:</b> <i>"YOUTH #FORINDONESIA Vol. 2"</i> (80 Young Indonesians Anthology)</li>
         <li>⚡ <b>Core Mindset:</b> <code>{ design, develop, deploy }</code></li>
       </ul>
