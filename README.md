@@ -37,7 +37,7 @@
 <table>
   <tr>
     <td width="58%" valign="top">
-      <h3><code>01 // ABOUT_ME.json</h3>
+      <h3><code>01 // ABOUT ME</code></h3>
       <p>
         Hi, I'm <b>Dewi Aidah</b> — an Information Systems student at <b>Universitas Budi Luhur</b> and an <b>ICT Laboratory Assistant</b>. I bridge structured system logic with creative visual design to build practical web applications and user-centered interfaces.
       </p>
@@ -65,7 +65,7 @@
 <!-- 4. 3D ISOMETRIC CONTRIBUTION GRAPH (HERO 3D ELEMENT)                  -->
 <!-- ===================================================================== -->
 <div align="center">
-  <h3><code>02 // 3D_CONTRIBUTION_CITYSCAPE</code></h3>
+  <h3><code>02 // 3D CONTRIBUTION CITYSCAPE</code></h3>
   <p><sub><i>Visualizing commits as an isometric 3D skyline — updated automatically every 24 hours</i></sub></p>
   
   <!-- Pastikan file profile-3d.yml sudah dijalankan (lihat panduan di bawah) -->
@@ -81,7 +81,7 @@
 <!-- ===================================================================== -->
 <!-- 5. FEATURED PROJECTS SHOWCASE (3-CARD BENTO GRID)                     -->
 <!-- ===================================================================== -->
-<h3><code>03 // FEATURED_PROJECTS</code></h3>
+<h3><code>03 // FEATURED PROJECTS</code></h3>
 
 <table>
   <tr>
@@ -177,7 +177,7 @@
       </ul>
     </td>
     <td width="50%" align="center" valign="middle">
-      <h3><code>06 // GITHUB_TELEMETRY</code></h3>
+      <h3><code>06 // GITHUB TELEMETRY</code></h3>
       <img src="https://github-readme-stats.vercel.app/api?username=dewaidah15&show_icons=true&bg_color=0d1117&title_color=a78bfa&icon_color=7c3aed&text_color=e2e8f0&border_color=312e81&hide_border=false" width="100%" alt="GitHub Stats" />
       <br /><br />
       <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dewaidah15&layout=compact&bg_color=0d1117&title_color=a78bfa&text_color=e2e8f0&border_color=312e81" width="100%" alt="Top Languages" />
